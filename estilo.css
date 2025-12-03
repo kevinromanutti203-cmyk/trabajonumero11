@@ -1,0 +1,138 @@
+/* Fuente base y espaciado general */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+/* Marca principal del navbar */
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+/* Sección de inicio con fondo degradado y centrado vertical */
+#inicio {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Altura mínima y bordes redondeados para los items del carrusel */
+.carousel-inner .carousel-item div {
+    min-height: 300px;
+    border-radius: 10px;
+}
+
+/* Tarjetas con sombra y animación al pasar el mouse */
+.card {
+    transition: transform 0.3s ease;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Efecto hover en tarjetas */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Pestañas de navegación: color y peso de fuente */
+.nav-tabs .nav-link {
+    color: #495057;
+    font-weight: 500;
+}
+
+/* Pestaña activa con fondo y borde azul */
+.nav-tabs .nav-link.active {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: white;
+}
+
+/* Botón de acordeón expandido con fondo azul */
+.accordion-button:not(.collapsed) {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Línea de tiempo: tarjetas con borde izquierdo amarillo */
+.timeline .card {
+    border-left: 4px solid #ffc107;
+}
+
+/* Botones redondeados y fuente seminegrita */
+.btn {
+    border-radius: 25px;
+    font-weight: 500;
+}
+
+/* Botón primario con degradado azul */
+.btn-primary {
+    background: linear-gradient(45deg, #007bff, #0056b3);
+    border: none;
+}
+
+/* Hover en botón primario: degradado más oscuro */
+.btn-primary:hover {
+    background: linear-gradient(45deg, #0056b3, #004085);
+}
+
+/* Espaciado para scroll en secciones */
+section {
+    scroll-margin-top: 80px;
+}
+
+/* Enlaces en offcanvas: bloque, padding y color */
+.offcanvas-body a {
+    display: block;
+    padding: 10px 0;
+    color: #495057;
+    font-size: 1.1rem;
+}
+
+/* Hover en enlaces offcanvas: color azul y desplazamiento */
+.offcanvas-body a:hover {
+    color: #007bff;
+    padding-left: 10px;
+    transition: all 0.3s ease;
+}
+
+/* Paginación: color azul en enlaces */
+.pagination .page-link {
+    color: #007bff;
+}
+
+/* Paginación activa: fondo y borde azul */
+.pagination .page-item.active .page-link {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+/* Responsivo para pantallas pequeñas */
+@media (max-width: 768px) {
+    /* Título grande reducido */
+    .display-4 {
+        font-size: 2rem;
+    }
+    /* Carrusel más bajo */
+    .carousel-inner .carousel-item div {
+        min-height: 200px;
+    }
+    /* Botón grande reducido */
+    .btn-lg {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+    }
+}
+
+/* Fondo degradado oscuro para elementos con bg-dark */
+.bg-dark {
+    background: linear-gradient(135deg, #2c3e50, #34495e) !important;
+}
+
+/* Footer sin margen superior extra */
+footer {
+    margin-top: 0;
+}
